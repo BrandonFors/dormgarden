@@ -1077,6 +1077,129 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Connector:TestPoint"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "TP"
+				(at 0 6.858 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint"
+				(at 0 5.08 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "test point"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "test point tp"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TestPoint_0_1"
+				(circle
+					(center 0 3.302)
+					(radius 0.762)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TestPoint_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector_Generic:Conn_01x02"
 			(pin_names
 				(offset 1.016)
@@ -4620,16 +4743,8 @@
 		(uuid "6b0ddb2e-dece-4fc9-a5cd-f5c969b269b4")
 	)
 	(no_connect
-		(at 102.87 30.48)
-		(uuid "75b7b144-9a33-4029-9366-fd4b13d937e1")
-	)
-	(no_connect
 		(at 196.85 59.69)
 		(uuid "8e868706-96bd-41b8-be00-872e2f449332")
-	)
-	(no_connect
-		(at 102.87 55.88)
-		(uuid "9135ed0f-1c96-4358-9d82-e1a95a010130")
 	)
 	(no_connect
 		(at 217.17 59.69)
@@ -4640,28 +4755,8 @@
 		(uuid "b61ab990-30e2-4732-a159-a652d7f34f86")
 	)
 	(no_connect
-		(at 102.87 66.04)
-		(uuid "bfa2300b-a27f-4dff-8253-f711d30dc691")
-	)
-	(no_connect
-		(at 102.87 60.96)
-		(uuid "c0f57a9a-ed19-4718-8c5d-7fdecca86fea")
-	)
-	(no_connect
 		(at 48.26 129.54)
 		(uuid "c8f1d2cd-2f4d-4094-a72e-d3f3cb460c3a")
-	)
-	(no_connect
-		(at 102.87 33.02)
-		(uuid "cf777bce-6f45-41d4-8d02-0be7a5455144")
-	)
-	(no_connect
-		(at 102.87 50.8)
-		(uuid "d1461f3f-64c3-41d6-8ab4-42824cc79841")
-	)
-	(no_connect
-		(at 102.87 53.34)
-		(uuid "dc96c024-ce08-4058-878a-47a527926815")
 	)
 	(wire
 		(pts
@@ -4805,6 +4900,16 @@
 	)
 	(wire
 		(pts
+			(xy 100.33 128.27) (xy 111.76 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1de457bd-07f1-4f1a-a3f1-2af0a60668fc")
+	)
+	(wire
+		(pts
 			(xy 76.2 177.8) (xy 76.2 180.34)
 		)
 		(stroke
@@ -4822,6 +4927,16 @@
 			(type default)
 		)
 		(uuid "20f57d55-ea9e-4188-8a71-f89ae1ee7c2d")
+	)
+	(wire
+		(pts
+			(xy 101.6 142.24) (xy 113.03 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "23a7ed3a-8511-4b54-8317-bf40f28bc25f")
 	)
 	(wire
 		(pts
@@ -4852,6 +4967,16 @@
 			(type default)
 		)
 		(uuid "25fc996f-bec6-4d99-850f-b0d43651309b")
+	)
+	(wire
+		(pts
+			(xy 140.97 116.84) (xy 149.86 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "27c4e56c-06ce-42df-b9c9-b7d322867542")
 	)
 	(wire
 		(pts
@@ -5025,6 +5150,16 @@
 	)
 	(wire
 		(pts
+			(xy 172.72 96.52) (xy 181.61 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3aec60ec-9d7f-4160-bb47-40f43f6359e0")
+	)
+	(wire
+		(pts
 			(xy 213.36 138.43) (xy 224.79 138.43)
 		)
 		(stroke
@@ -5062,6 +5197,16 @@
 			(type default)
 		)
 		(uuid "4141324e-cbf6-493d-b4ec-b96e2c164144")
+	)
+	(wire
+		(pts
+			(xy 140.97 111.76) (xy 149.86 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4258e8a2-0867-4737-a628-f5d189264bda")
 	)
 	(wire
 		(pts
@@ -5285,6 +5430,16 @@
 	)
 	(wire
 		(pts
+			(xy 110.49 50.8) (xy 102.87 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "562f0b7b-53b8-4e6a-82b6-d17d8ebcf954")
+	)
+	(wire
+		(pts
 			(xy 215.9 33.02) (xy 231.14 33.02)
 		)
 		(stroke
@@ -5332,6 +5487,16 @@
 			(type default)
 		)
 		(uuid "58cc7a24-43b5-4bcf-b870-a7861400448a")
+	)
+	(wire
+		(pts
+			(xy 140.97 86.36) (xy 149.86 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5b8b85cc-45a2-4812-95fb-ad4b409b346b")
 	)
 	(wire
 		(pts
@@ -5465,6 +5630,16 @@
 	)
 	(wire
 		(pts
+			(xy 140.97 81.28) (xy 149.86 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f37d635-f17d-4f21-9109-92990d20b0f6")
+	)
+	(wire
+		(pts
 			(xy 49.53 182.88) (xy 49.53 180.34)
 		)
 		(stroke
@@ -5565,6 +5740,16 @@
 	)
 	(wire
 		(pts
+			(xy 172.72 86.36) (xy 181.61 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "829dadb6-c782-4344-8872-facba740e9f1")
+	)
+	(wire
+		(pts
 			(xy 248.92 146.05) (xy 248.92 149.86)
 		)
 		(stroke
@@ -5605,6 +5790,16 @@
 	)
 	(wire
 		(pts
+			(xy 172.72 81.28) (xy 181.61 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "87fd8ae2-107b-4493-94ee-7f4729482af2")
+	)
+	(wire
+		(pts
 			(xy 218.44 62.23) (xy 217.17 62.23)
 		)
 		(stroke
@@ -5612,6 +5807,16 @@
 			(type default)
 		)
 		(uuid "8809a315-1b55-4234-90a3-cb9d8a24a0c3")
+	)
+	(wire
+		(pts
+			(xy 102.87 66.04) (xy 110.49 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "88c92c24-1a95-46bd-a8a5-7c816a63bd78")
 	)
 	(wire
 		(pts
@@ -5672,6 +5877,16 @@
 			(type default)
 		)
 		(uuid "91b8ef65-dff1-46f7-a79e-1a74f4908ac1")
+	)
+	(wire
+		(pts
+			(xy 172.72 91.44) (xy 181.61 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "92639a70-7b3f-4ef7-8fd9-73a60f766cfc")
 	)
 	(wire
 		(pts
@@ -5742,6 +5957,16 @@
 			(type default)
 		)
 		(uuid "9c99acbb-7913-4282-8dd9-5630c73d0b2a")
+	)
+	(wire
+		(pts
+			(xy 102.87 60.96) (xy 110.49 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a20700ec-bf96-4a84-b6c8-1d39db82e466")
 	)
 	(wire
 		(pts
@@ -5865,7 +6090,17 @@
 	)
 	(wire
 		(pts
-			(xy 102.87 63.5) (xy 109.22 63.5)
+			(xy 102.87 30.48) (xy 110.49 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b4259669-5f7e-4907-ba4f-08be262b2a10")
+	)
+	(wire
+		(pts
+			(xy 102.87 63.5) (xy 110.49 63.5)
 		)
 		(stroke
 			(width 0)
@@ -5892,6 +6127,16 @@
 			(type default)
 		)
 		(uuid "ba90117d-473d-431e-8b60-45e012ea1729")
+	)
+	(wire
+		(pts
+			(xy 100.33 121.92) (xy 111.76 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bacea940-dd10-47b1-9d98-7accfb219e21")
 	)
 	(wire
 		(pts
@@ -5925,6 +6170,16 @@
 	)
 	(wire
 		(pts
+			(xy 140.97 106.68) (xy 149.86 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bed66ef0-cb7f-42e4-9a95-ac3b715553e2")
+	)
+	(wire
+		(pts
 			(xy 58.42 165.1) (xy 60.96 165.1)
 		)
 		(stroke
@@ -5942,6 +6197,16 @@
 			(type default)
 		)
 		(uuid "c1e731f0-f63c-4201-b950-f040dd1bfa95")
+	)
+	(wire
+		(pts
+			(xy 102.87 58.42) (xy 110.49 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c3076f15-977c-481b-8ea7-8aa018ed3ec8")
 	)
 	(wire
 		(pts
@@ -5985,6 +6250,16 @@
 	)
 	(wire
 		(pts
+			(xy 102.87 55.88) (xy 110.49 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cc2f9294-8b79-4150-8643-37f995a2a46a")
+	)
+	(wire
+		(pts
 			(xy 191.77 52.07) (xy 191.77 57.15)
 		)
 		(stroke
@@ -6002,6 +6277,16 @@
 			(type default)
 		)
 		(uuid "cca16401-2995-46d9-9362-8357d0e314de")
+	)
+	(wire
+		(pts
+			(xy 102.87 53.34) (xy 110.49 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d38cd72c-1296-4f42-93cf-69ff2e9f5a62")
 	)
 	(wire
 		(pts
@@ -6075,6 +6360,16 @@
 	)
 	(wire
 		(pts
+			(xy 101.6 135.89) (xy 113.03 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e0a0fc0d-2e18-4ab2-8aba-6893dfb1fea8")
+	)
+	(wire
+		(pts
 			(xy 227.33 46.99) (xy 227.33 66.04)
 		)
 		(stroke
@@ -6145,6 +6440,16 @@
 	)
 	(wire
 		(pts
+			(xy 140.97 91.44) (xy 149.86 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f42beb90-77b9-4421-a8d2-3d31add7effa")
+	)
+	(wire
+		(pts
 			(xy 39.37 40.64) (xy 46.99 40.64)
 		)
 		(stroke
@@ -6162,6 +6467,46 @@
 			(type default)
 		)
 		(uuid "f46a2419-202d-4a93-b53a-1dd5d4a9f8cd")
+	)
+	(wire
+		(pts
+			(xy 140.97 96.52) (xy 149.86 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f47a4a62-dbb8-4f80-b035-3c51d3d7a07d")
+	)
+	(wire
+		(pts
+			(xy 102.87 33.02) (xy 110.49 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f481e75f-ebde-433e-aa8c-15399e5b7dc0")
+	)
+	(wire
+		(pts
+			(xy 140.97 121.92) (xy 149.86 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f6601051-c0cd-4df3-ad3c-e84b393a0e74")
+	)
+	(wire
+		(pts
+			(xy 140.97 101.6) (xy 149.86 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f67f2e7c-4c90-4b72-94d0-df505e38e87a")
 	)
 	(wire
 		(pts
@@ -6243,6 +6588,26 @@
 		)
 		(uuid "ff1a2a42-7493-4b7f-afeb-90eb50d26e52")
 	)
+	(label "GPIO21"
+		(at 172.72 96.52 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "05199df8-f7d2-4fea-a44a-2a663a31e58f")
+	)
+	(label "GPIO10"
+		(at 172.72 86.36 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "1010cfc9-498c-4705-a007-83816fb070b8")
+	)
 	(label "GPIO0"
 		(at 261.62 138.43 180)
 		(effects
@@ -6252,6 +6617,16 @@
 			(justify right bottom)
 		)
 		(uuid "140bbfac-1bb1-4db8-ae4c-e72df48121b5")
+	)
+	(label "GPIO0"
+		(at 140.97 81.28 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "15e3da4f-4060-4525-98bd-c6d5d4fc9969")
 	)
 	(label "GPIO3"
 		(at 195.58 138.43 0)
@@ -6283,6 +6658,26 @@
 		)
 		(uuid "1f511829-dfba-445c-af0b-328e981b62ce")
 	)
+	(label "GPIO3"
+		(at 140.97 96.52 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "1fbcb0e1-db8c-48b2-89a0-203aae846de1")
+	)
+	(label "GPIO20"
+		(at 172.72 91.44 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "242361f5-0b0f-488d-8e72-b94ebe178d92")
+	)
 	(label "GPIO9"
 		(at 85.09 165.1 180)
 		(effects
@@ -6303,8 +6698,18 @@
 		)
 		(uuid "3351e50c-85a0-4279-9fbb-c69269c827fb")
 	)
+	(label "GPIO21"
+		(at 110.49 33.02 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "45d78b1a-ea7b-40ab-8612-2bc9f111565a")
+	)
 	(label "GPIO9"
-		(at 109.22 63.5 180)
+		(at 110.49 63.5 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -6353,6 +6758,46 @@
 		)
 		(uuid "5d925c4c-c0be-4d49-92f8-f725d88d53b5")
 	)
+	(label "GPIO7"
+		(at 140.97 116.84 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "608aaa45-00c6-453a-8637-0692f705f7b0")
+	)
+	(label "GPIO20"
+		(at 110.49 30.48 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "62b01a4d-0f6d-4607-8c85-f7825170eeea")
+	)
+	(label "VBAT"
+		(at 100.33 128.27 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "6786bcd8-0e03-4d12-b46c-7d779cef9ef2")
+	)
+	(label "GPIO1"
+		(at 140.97 86.36 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "6ddb5397-cc2b-4ff6-935a-445bec563df9")
+	)
 	(label "GPIO2"
 		(at 110.49 45.72 180)
 		(effects
@@ -6382,6 +6827,16 @@
 			(justify right bottom)
 		)
 		(uuid "8a687572-a1b7-429f-af9f-e4d549c8e3a8")
+	)
+	(label "GPIO4"
+		(at 140.97 101.6 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "8e5ff1dc-a92f-4de2-9386-75c293adc27c")
 	)
 	(label "USB_D+"
 		(at 111.76 40.64 180)
@@ -6433,6 +6888,26 @@
 		)
 		(uuid "a7afb258-be3d-4a24-aed6-90e66d534845")
 	)
+	(label "GPIO8"
+		(at 140.97 121.92 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a8cd6262-d040-4dbb-ae6e-58785a32473e")
+	)
+	(label "GPIO8"
+		(at 110.49 60.96 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "b471a15d-d4f1-4fc0-b0a0-7b4b36fbf051")
+	)
 	(label "GPIO2"
 		(at 92.71 187.96 90)
 		(effects
@@ -6442,6 +6917,26 @@
 			(justify left bottom)
 		)
 		(uuid "bab9c8ce-0b66-419b-af87-9e9b1cbcaf7a")
+	)
+	(label "GPIO7"
+		(at 110.49 58.42 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "bd0b2b24-43b0-478f-b69c-d44e04bc650c")
+	)
+	(label "VUSB"
+		(at 100.33 121.92 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c11e6241-6755-44d7-afeb-177274e2ee82")
 	)
 	(label "USB_D+"
 		(at 57.15 116.84 180)
@@ -6453,6 +6948,36 @@
 		)
 		(uuid "c2472e5c-ab9c-4aa9-bf63-54d8823965b6")
 	)
+	(label "GPIO2"
+		(at 140.97 91.44 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "c68b7ee9-4cf7-477c-a712-b889e51214bd")
+	)
+	(label "GPIO9"
+		(at 172.72 81.28 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ceb6d1f7-b722-4d5a-9705-26b135167deb")
+	)
+	(label "GPIO6"
+		(at 140.97 111.76 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d32c7d27-a11a-4692-856f-9aa0f6222213")
+	)
 	(label "GPIO0"
 		(at 39.37 38.1 0)
 		(effects
@@ -6463,6 +6988,46 @@
 		)
 		(uuid "dbd10684-8d94-483c-b356-c366b139f925")
 	)
+	(label "GPIO6"
+		(at 110.49 55.88 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e30db189-4ee8-4bea-9bd6-25e57561696d")
+	)
+	(label "GPIO4"
+		(at 110.49 50.8 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e648bf81-20b0-447c-bd5a-9f714f7b54c9")
+	)
+	(label "GPIO5"
+		(at 110.49 53.34 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e99e19c4-6c1c-44c6-80f5-d7a163c3c662")
+	)
+	(label "GPIO10"
+		(at 110.49 66.04 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ecbc6670-cda7-45b4-ab30-e6e9165e391a")
+	)
 	(label "GPIO1"
 		(at 39.37 40.64 0)
 		(effects
@@ -6472,6 +7037,16 @@
 			(justify left bottom)
 		)
 		(uuid "ee9956ae-9345-4692-bd10-92cd01322b7a")
+	)
+	(label "GPIO5"
+		(at 140.97 106.68 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ef1ce5e8-7d60-4f10-9657-c8de753effd9")
 	)
 	(label "EN"
 		(at 39.37 30.48 0)
@@ -6492,6 +7067,85 @@
 			(justify right bottom)
 		)
 		(uuid "fdc44746-2ace-45a2-abbd-d59342299e82")
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 149.86 101.6 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "05736728-965f-424c-b2d4-d334977d97df")
+		(property "Reference" "TP4"
+			(at 154.94 100.3299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 154.94 102.8699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 149.86 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 149.86 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 149.86 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dff7419f-b650-4490-a6b2-b1c0a45bbebf")
+		)
+		(instances
+			(project "gardenprobe_v2"
+				(path "/9bab7fff-ede6-4598-93e7-6bafe3753064"
+					(reference "TP4")
+					(unit 1)
+				)
+			)
+		)
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -6758,6 +7412,85 @@
 			(project "gardenprobe_v2"
 				(path "/9bab7fff-ede6-4598-93e7-6bafe3753064"
 					(reference "R3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 149.86 81.28 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0fb98a5b-00cb-4f96-aa19-e6ad924f1103")
+		(property "Reference" "TP0"
+			(at 154.94 80.0099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 154.94 82.5499 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 149.86 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 149.86 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 149.86 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "840b62a2-412c-4699-a5b8-f71e6f466422")
+		)
+		(instances
+			(project "gardenprobe_v2"
+				(path "/9bab7fff-ede6-4598-93e7-6bafe3753064"
+					(reference "TP0")
 					(unit 1)
 				)
 			)
@@ -7346,6 +8079,164 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 149.86 91.44 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "23d2536a-cf5b-4973-beb6-de914a12e31f")
+		(property "Reference" "TP2"
+			(at 154.94 90.1699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 154.94 92.7099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 149.86 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 149.86 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 149.86 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e98c46e6-e7cd-4e2e-88eb-8ef9da8212ed")
+		)
+		(instances
+			(project "gardenprobe_v2"
+				(path "/9bab7fff-ede6-4598-93e7-6bafe3753064"
+					(reference "TP2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 149.86 106.68 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "27f01179-00ba-4696-a44d-a834b608a976")
+		(property "Reference" "TP5"
+			(at 154.94 105.4099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 154.94 107.9499 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 149.86 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 149.86 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 149.86 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e33ab651-e2ce-4b59-bbc1-06c5cf0fda1e")
+		)
+		(instances
+			(project "gardenprobe_v2"
+				(path "/9bab7fff-ede6-4598-93e7-6bafe3753064"
+					(reference "TP5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C_US")
 		(at 123.19 43.18 0)
 		(unit 1)
@@ -7532,6 +8423,84 @@
 			(project "gardenprobe_v2"
 				(path "/9bab7fff-ede6-4598-93e7-6bafe3753064"
 					(reference "C14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 101.6 142.24 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2aacdd4b-5310-4f68-b2a8-a7f6b2fc9ebe")
+		(property "Reference" "#PWR04"
+			(at 101.6 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 101.6 147.32 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 101.6 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 101.6 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 101.6 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "58eee664-6bdc-4977-ad6b-b0f64eb04ef9")
+		)
+		(instances
+			(project "gardenprobe_v2"
+				(path "/9bab7fff-ede6-4598-93e7-6bafe3753064"
+					(reference "#PWR04")
 					(unit 1)
 				)
 			)
@@ -7966,6 +8935,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 149.86 111.76 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3517fc01-3437-4f14-85c5-3f7d280e8116")
+		(property "Reference" "TP6"
+			(at 154.94 110.4899 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 154.94 113.0299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 149.86 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 149.86 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 149.86 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "70fc2c89-0aa7-4a16-85ac-e2ecf63bcaaa")
+		)
+		(instances
+			(project "gardenprobe_v2"
+				(path "/9bab7fff-ede6-4598-93e7-6bafe3753064"
+					(reference "TP6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C_Small_US")
 		(at 203.2 105.41 0)
 		(unit 1)
@@ -8236,6 +9284,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 149.86 116.84 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3b100405-2b0b-4af0-b360-d00af2547666")
+		(property "Reference" "TP7"
+			(at 154.94 115.5699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 154.94 118.1099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 149.86 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 149.86 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 149.86 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "224b7134-6369-4bca-a0a1-dbdf8220815d")
+		)
+		(instances
+			(project "gardenprobe_v2"
+				(path "/9bab7fff-ede6-4598-93e7-6bafe3753064"
+					(reference "TP7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:LED")
 		(at 140.97 44.45 180)
 		(unit 1)
@@ -8431,6 +9558,164 @@
 			(project "gardenprobe_v2"
 				(path "/9bab7fff-ede6-4598-93e7-6bafe3753064"
 					(reference "D2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 181.61 81.28 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4012807b-d10a-4df4-aca8-2c14a08126bc")
+		(property "Reference" "TP9"
+			(at 186.69 80.0099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 186.69 82.5499 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 181.61 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 181.61 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 181.61 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e7aca943-b772-4322-be64-588bc889e677")
+		)
+		(instances
+			(project "gardenprobe_v2"
+				(path "/9bab7fff-ede6-4598-93e7-6bafe3753064"
+					(reference "TP9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 149.86 86.36 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "43540473-2b84-4efa-a7df-eb480d7a4046")
+		(property "Reference" "TP1"
+			(at 154.94 85.0899 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 154.94 87.6299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 149.86 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 149.86 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 149.86 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "02728b90-cbd7-4aae-bba9-a67f1db454fe")
+		)
+		(instances
+			(project "gardenprobe_v2"
+				(path "/9bab7fff-ede6-4598-93e7-6bafe3753064"
+					(reference "TP1")
 					(unit 1)
 				)
 			)
@@ -8998,6 +10283,85 @@
 			(project "gardenprobe_v2"
 				(path "/9bab7fff-ede6-4598-93e7-6bafe3753064"
 					(reference "#PWR012")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 181.61 86.36 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5f043376-a1c2-4855-871f-cf6daadd2da0")
+		(property "Reference" "TP10"
+			(at 186.69 85.0899 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 186.69 87.6299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 181.61 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 181.61 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 181.61 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "deb9f79f-08b8-4b41-96f6-6871539948c9")
+		)
+		(instances
+			(project "gardenprobe_v2"
+				(path "/9bab7fff-ede6-4598-93e7-6bafe3753064"
+					(reference "TP10")
 					(unit 1)
 				)
 			)
@@ -11207,6 +12571,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 111.76 121.92 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8f44e782-d318-490b-8b6d-105e450b39f7")
+		(property "Reference" "TPUSB1"
+			(at 116.84 120.6499 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 116.84 123.1899 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 111.76 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 111.76 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 111.76 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b3ffc415-509c-40b7-9c43-59bbc8872e93")
+		)
+		(instances
+			(project "gardenprobe_v2"
+				(path "/9bab7fff-ede6-4598-93e7-6bafe3753064"
+					(reference "TPUSB1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R_US")
 		(at 248.92 142.24 0)
 		(unit 1)
@@ -11595,6 +13038,164 @@
 			(project "gardenprobe_v2"
 				(path "/9bab7fff-ede6-4598-93e7-6bafe3753064"
 					(reference "U4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 111.76 128.27 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "927768d4-f693-44aa-a4a2-1adb80bd404a")
+		(property "Reference" "TPBAT1"
+			(at 116.84 126.9999 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 116.84 129.5399 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 111.76 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 111.76 133.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 111.76 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8a018dcc-a681-41f7-9380-702dc675214e")
+		)
+		(instances
+			(project "gardenprobe_v2"
+				(path "/9bab7fff-ede6-4598-93e7-6bafe3753064"
+					(reference "TPBAT1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 113.03 142.24 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "929e31d2-f8d1-4c64-9f8f-28e165a0d8b6")
+		(property "Reference" "TPGND1"
+			(at 118.11 140.9699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 118.11 143.5099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 113.03 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 113.03 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 113.03 142.24 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a9ff6cb3-8005-473e-ac5c-0a9190e02207")
+		)
+		(instances
+			(project "gardenprobe_v2"
+				(path "/9bab7fff-ede6-4598-93e7-6bafe3753064"
+					(reference "TPGND1")
 					(unit 1)
 				)
 			)
@@ -12337,6 +13938,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 149.86 121.92 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a6a1a599-a611-42e0-9b1b-9fed7dbf1b54")
+		(property "Reference" "TP8"
+			(at 154.94 120.6499 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 154.94 123.1899 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 149.86 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 149.86 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 149.86 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9c1cf53e-766d-4b21-9265-e678672f4131")
+		)
+		(instances
+			(project "gardenprobe_v2"
+				(path "/9bab7fff-ede6-4598-93e7-6bafe3753064"
+					(reference "TP8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 191.77 60.96 0)
 		(unit 1)
@@ -12408,6 +14088,85 @@
 			(project "gardenprobe_v2"
 				(path "/9bab7fff-ede6-4598-93e7-6bafe3753064"
 					(reference "#PWR030")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 149.86 96.52 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "aec1fd4e-d041-40f6-87f6-e3e210f5e7dd")
+		(property "Reference" "TP3"
+			(at 154.94 95.2499 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 154.94 97.7899 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 149.86 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 149.86 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 149.86 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0e005ef0-09a2-4b32-977b-e7e56ab587f6")
+		)
+		(instances
+			(project "gardenprobe_v2"
+				(path "/9bab7fff-ede6-4598-93e7-6bafe3753064"
+					(reference "TP3")
 					(unit 1)
 				)
 			)
@@ -13024,6 +14783,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 181.61 96.52 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c13b8bb6-9c55-4dae-959a-5238057e69ee")
+		(property "Reference" "TP21"
+			(at 186.69 95.2499 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 186.69 97.7899 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 181.61 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 181.61 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 181.61 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d5c1c232-e0de-474d-83f0-aa8f9b1ac28d")
+		)
+		(instances
+			(project "gardenprobe_v2"
+				(path "/9bab7fff-ede6-4598-93e7-6bafe3753064"
+					(reference "TP21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+3.3V")
 		(at 267.97 92.71 0)
 		(unit 1)
@@ -13096,6 +14934,85 @@
 			(project "gardenprobe_v2"
 				(path "/9bab7fff-ede6-4598-93e7-6bafe3753064"
 					(reference "#PWR022")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 181.61 91.44 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d21fd7f9-eba7-495e-ad1a-17d567931907")
+		(property "Reference" "TP20"
+			(at 186.69 90.1699 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 186.69 92.7099 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 181.61 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 181.61 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 181.61 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5209932f-4374-4cef-9158-fc3d3d798c5b")
+		)
+		(instances
+			(project "gardenprobe_v2"
+				(path "/9bab7fff-ede6-4598-93e7-6bafe3753064"
+					(reference "TP20")
 					(unit 1)
 				)
 			)
@@ -14309,6 +16226,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 113.03 135.89 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "e686085c-ce64-4bd8-9f1f-26991bf5a0a1")
+		(property "Reference" "TP3V3"
+			(at 118.11 134.6199 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 118.11 137.1599 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "TestPoint:TestPoint_Pad_D1.0mm"
+			(at 113.03 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 113.03 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "test point"
+			(at 113.03 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "08be6a42-8a72-471a-bd48-85ad6ce07e43")
+		)
+		(instances
+			(project "gardenprobe_v2"
+				(path "/9bab7fff-ede6-4598-93e7-6bafe3753064"
+					(reference "TP3V3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "1_Power_Managment:FS8205A")
 		(at 207.01 59.69 0)
 		(unit 1)
@@ -14775,6 +16771,84 @@
 			(project "gardenprobe_v2"
 				(path "/9bab7fff-ede6-4598-93e7-6bafe3753064"
 					(reference "#PWR02")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3.3V")
+		(at 101.6 135.89 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f49cfaea-3aea-49cc-ab07-7a0499b5a8ef")
+		(property "Reference" "#PWR024"
+			(at 101.6 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 101.6 130.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 101.6 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 101.6 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
+			(at 101.6 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c5523571-49b3-40cd-bff4-7e74a3bcaa22")
+		)
+		(instances
+			(project "gardenprobe_v2"
+				(path "/9bab7fff-ede6-4598-93e7-6bafe3753064"
+					(reference "#PWR024")
 					(unit 1)
 				)
 			)
