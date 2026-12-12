@@ -13,9 +13,21 @@ void hal_delay_us(uint32_t us);
 void hal_delay_ms(uint32_t ms);
 uint32_t hal_get_time_ms();
 
-// I2C
-void hal_i2c_write(uint8_t *buf, uint16_t size);
-void hal_i2c_mem_write(uint16_t mem_addr, uint16_t mem_addr_size, uint8_t *buf, uint16_t size);
-void hal_i2c_read(uint8_t *buf, uint16_t size);
-void hal_i2c_mem_read(uint16_t mem_addr, uint16_t mem_addr_size, uint8_t *buf, uint16_t buf_size);
+// LED
+void hal_led_put(uint8_t value);
+
+// BUTTON
+void hal_poll_button();
+
+// PWM
+void hal_pwm_on();
+void hal_pwm_off();
+
+// ADC
+uint32_t hal_adc_read_voltage_mv();
+
+// SLEEP
+void hal_set_sleep_period_us(uint64_t us);
+void hal_start_sleep();
+
 #endif /* HAL_H */

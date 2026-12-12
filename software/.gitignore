@@ -2,3 +2,5 @@ build
 
 // Removed to avoid password exposure
 sdkconfig*
+
+wifi_list.txt

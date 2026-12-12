@@ -34,7 +34,7 @@ void get_time_str(){
 
 static const char *TAG = "HTTP Dormgarden";
 
-int http_dormgarden_plant_log_post(const char* plant_name, uint16_t moisture_reading){
+int http_dormgarden_plant_log_post(const char* plant_name, float moisture_reading){
     char send_buf[SND_BUF_SIZE] = {0};
     char res_buf[RES_BUF_SIZE] = {0};
     char cur_time_str[CUR_TIME_STR_SIZE] = {0};
