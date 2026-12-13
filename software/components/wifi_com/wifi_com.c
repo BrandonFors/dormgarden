@@ -134,7 +134,7 @@ bool wait_for_connection(){
   return true;
 }
 
-int wifi_http_request(const char *host, const char *port, const char *request, char *res_buf, int res_buf_len){
+int32_t wifi_http_request(const char *host, const char *port, const char *request, char *res_buf, int res_buf_len){
   network_event_bits = xEventGroupGetBits(network_event_group);
   if (!(network_event_bits & WIFI_STA_CONNECTED_BIT) ||
     !((network_event_bits & WIFI_STA_IPV4_OBTAINED_BIT) ||
@@ -253,4 +253,13 @@ int wifi_http_request(const char *host, const char *port, const char *request, c
   }
 
   return 0;
+}
+
+int32_t wifi_sntp_sync_wait_ms(uint32_t ms){
+    esp_err_t esp_ret = ESP_OK;
+    esp_ret = esp_netif_sntp_sync_wait(pdMS_TO_TICKS(ms));
+    if(esp_ret != ESP_OK){
+        return -1;
+    }
+    return 0;
 }

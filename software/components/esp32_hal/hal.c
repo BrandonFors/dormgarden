@@ -136,6 +136,10 @@ uint32_t hal_get_time_ms(){
     return (uint32_t)(esp_timer_get_time() / 1000);
 }
 
+uint64_t hal_get_time_us(){
+    return esp_timer_get_time();
+}
+
 void hal_led_put(uint8_t value){
     gpio_set_level(LED_PIN, value);
 }

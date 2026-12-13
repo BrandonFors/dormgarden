@@ -12,6 +12,7 @@ void my_hal_init();
 void hal_delay_us(uint32_t us);
 void hal_delay_ms(uint32_t ms);
 uint32_t hal_get_time_ms();
+uint64_t hal_get_time_us();
 
 // LED
 void hal_led_put(uint8_t value);
