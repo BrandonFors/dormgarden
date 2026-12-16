@@ -9,7 +9,7 @@ connect.execute('''
     device_id INTEGER NOT NULL,
     plant_name TEXT NOT NULL,
     timestamp TEXT NOT NULL,
-    moisture_reading INTEGER NOT NULL
+    moisture_reading FLOAT(5) NOT NULL
     )
     ''')
 

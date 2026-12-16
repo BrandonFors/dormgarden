@@ -22,14 +22,17 @@ IP_ADDR=$(hostname -I | cut -d " " -f 1)
 cat > "$USER_SERVICE_DIR/dormgarden_server.service" << EOF
 [Unit]
 Description=Service to run dormgarden server
+After=default.target
 
 [Service]
 Type=simple
 WorkingDirectory=$GARDEN_HOST_DIR
 ExecStart=$UV_PATH run gunicorn --workers 1 --bind "$IP_ADDR":9147 garden_server:app
+Restart=on-failure
+RestartSec=5s
 
 [Install]
-WantedBy=multi-user.target
+WantedBy=default.target
 EOF
 
 echo "Reloading systemd user daemon"
