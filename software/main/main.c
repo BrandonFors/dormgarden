@@ -48,6 +48,7 @@ typedef struct {
 // circular buffer helper functions
 int32_t cb_read(CircularBuffer* cb, meas_data_t *meas_data);
 void cb_write(CircularBuffer* cb, meas_data_t *meas_data);
+int32_t cb_get_size(CircularBuffer* cb);
 
 
 void app_main(void)
@@ -66,6 +67,8 @@ void app_main(void)
     hal_set_sleep_period_us(SLEEP_PERIOD_US);
     //brief delay to allow for serial monitor to connect
     hal_delay_ms(2000);
+
+    // print out MAC address for wifi config/debug purposes
     wifi_sta_print_mac();
 
     // Turn on probe pwm
@@ -108,8 +111,12 @@ void app_main(void)
     wifi_com_init();
     if( wifi_sntp_sync_wait_ms(SNTP_SYNC_WAIT_MS) >= 0){
         last_sntp_sync = hal_get_time_us();
+    }else{
+        printf("SNTP sync failed\n");
     }
 
+    // initialize start of awake period for the purpose of measuring awake time
+    wake_start = hal_get_time_us();
 
     while(1){
         struct tm *tm_local;
@@ -120,7 +127,7 @@ void app_main(void)
         uint16_t samples_taken = 0;
 
 
-        wake_start = hal_get_time_us();
+
 
         // capture measurement sequence start time
         //get local time
@@ -147,9 +154,11 @@ void app_main(void)
         printf("Moisture Pct: %f\n",moisture_pct);
 
         // attempt to uplink data from previous failed attempts
-        for(uint32_t i = 0; i < BUFFER_SIZE; i++){
+        int32_t cur_cb_size = cb_get_size(&cb);
+        for(uint32_t i = 0; i < cur_cb_size; i++){
             // read previous failure from circular buffer
             int32_t ret = cb_read(&cb, &meas_data);
+            // reduntant empty check (should be covered by for loop condition)
             if(ret < 0) break;
             // convert time into human readable text
             tm_local = localtime(&meas_data.time_t_timestamp);
@@ -196,7 +205,8 @@ void app_main(void)
             hal_set_sleep_period_us(SLEEP_PERIOD_US - wake_diff);
             hal_start_sleep();
         }
-
+        // log wake time immediately after waking up
+        wake_start = hal_get_time_us();
         //reinit to wifi before proceeding
         wifi_sta_init(NULL); // already bassed event group through com
     }
@@ -220,4 +230,8 @@ int32_t cb_read(CircularBuffer* cb, meas_data_t *meas_data) {
     cb->tail = (cb->tail + 1) % BUFFER_SIZE;
     cb->size--;
     return 0;
+}
+
+int32_t cb_get_size(CircularBuffer* cb){
+    return cb->size;
 }

@@ -35,8 +35,6 @@ static EventBits_t network_event_bits;
 static struct addrinfo hints;
 static struct timeval sock_timeout;
 
-static esp_sntp_config_t config;
-
 void wifi_com_init(){
   //Hints for DNS lookup
   hints = (struct addrinfo){
@@ -85,19 +83,23 @@ void wifi_com_init(){
       abort();
   }
 
+  esp_sntp_config_t config = ESP_NETIF_SNTP_DEFAULT_CONFIG("pool.ntp.org");
+  esp_ret = esp_netif_sntp_init(&config);
+  if(esp_ret != ESP_OK){
+      ESP_LOGE(TAG, "Failed to init SNTP");
+      abort();
+  }
+
+  //set timezone to south bend time
+  setenv("TZ","EST5EDT,M3.2.0/2,M11.1.0/2", 1);
+  tzset();
+
   // Initialize network connection
   esp_ret = wifi_sta_init(network_event_group);
   if (esp_ret != ESP_OK) {
       ESP_LOGE(TAG, "Error (%d): Failed to initialize WiFi", esp_ret);
       abort();
   }
-
-  config = (esp_sntp_config_t)ESP_NETIF_SNTP_DEFAULT_CONFIG("pool.ntp.org");
-  esp_netif_sntp_init(&config);
-
-  //set timezone to south bend time
-  setenv("TZ","EST5EDT,M3.2.0/2,M11.1.0/2", 1);
-  tzset();
 }
 
 
@@ -250,6 +252,11 @@ int32_t wifi_http_request(const char *host, const char *port, const char *reques
   //copy data to provided buffer (only works if rcv_buf catches response in one go)
   if(res_buf){
       strncpy(res_buf, recv_buf, res_buf_len);
+  }
+
+  // consider no data recieved back as a failure
+  if(recv_total == 0){
+      return -100;
   }
 
   return 0;

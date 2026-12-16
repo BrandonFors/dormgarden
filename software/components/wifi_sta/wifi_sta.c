@@ -459,6 +459,12 @@ esp_err_t wifi_sta_init(EventGroupHandle_t event_group){
     return ESP_FAIL;
   }
 
+  esp_ret = esp_netif_sntp_start();
+  if(esp_ret != ESP_OK){
+      ESP_LOGE(TAG, "Failed to start SNTP");
+      return ESP_FAIL;
+  }
+
   return ESP_OK;
 
 }
