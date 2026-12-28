@@ -19,16 +19,16 @@
 
 #define TIMESTAMP_SIZE 256
 
-#define SLEEP_PERIOD_US 900*1000*1000UL // 15 minutes
-#define SNTP_SYNC_WAIT_MS 60000
-#define SNTP_SYNC_PERIOD_US 7200*1000*1000UL // 2 hours
+#define SLEEP_PERIOD_US (4ULL*60ULL*60ULL*1000ULL*1000ULL) // 4 hours
+#define SNTP_SYNC_WAIT_MS (60000UL)
+#define SNTP_SYNC_PERIOD_US (2ULL*60ULL*60ULL*1000ULL*1000ULL) // 2 hours
 
 #define SENSOR_CHARGE_TIME_MS 2000
 #define NUM_CALIB_SAMPLES 5
 #define CALIB_SAMPLE_PERIOD_MS 1000
 #define NUM_MEAS_SAMPLES 10
 #define MEAS_SAMPLE_PERIOD_MS 2000
-#define MEAS_SAMPLE_PERIOD_US MEAS_SAMPLE_PERIOD_MS*1000
+#define MEAS_SAMPLE_PERIOD_US (MEAS_SAMPLE_PERIOD_MS*1000)
 
 #define BUFFER_SIZE 10
 
@@ -186,7 +186,7 @@ void app_main(void)
 
         // attempt to make sure that our internal clock is synced with the outside world
         // every SNTP_SYNC_PERIOD_US
-        if(hal_get_time_us() - last_sntp_sync > SNTP_SYNC_PERIOD_US){
+        if((int64_t)hal_get_time_us() - (int64_t)last_sntp_sync > SNTP_SYNC_PERIOD_US){
             if(wifi_sntp_sync_wait_ms(SNTP_SYNC_WAIT_MS)>=0){
                 last_sntp_sync = hal_get_time_us();
             }else{
@@ -201,7 +201,7 @@ void app_main(void)
         wake_diff = wake_end - wake_start;
 
         // sleep for the period minus the time we have spent doing work
-        if(SLEEP_PERIOD_US - wake_diff > 0){
+        if((int64_t)SLEEP_PERIOD_US - (int64_t)wake_diff > 0){
             hal_set_sleep_period_us(SLEEP_PERIOD_US - wake_diff);
             hal_start_sleep();
         }
@@ -217,9 +217,10 @@ void cb_write(CircularBuffer* cb, meas_data_t *meas_data) {
     cb->buffer[cb->head] = *meas_data;
     if (cb->size == BUFFER_SIZE) {
         cb->tail = (cb->tail + 1) % BUFFER_SIZE;
+    }else{
+        cb->size++;
     }
     cb->head = (cb->head + 1) % BUFFER_SIZE;
-    cb->size++;
 }
 
 int32_t cb_read(CircularBuffer* cb, meas_data_t *meas_data) {
