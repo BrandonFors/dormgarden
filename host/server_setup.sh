@@ -1,7 +1,7 @@
 #!/bin/sh
 
 SCRIPT_DIR=$(dirname "$0")
-REPO_DIR=$(pwd "$SCRIPT_DIR/..")
+REPO_DIR=$(pwd "$SCRIPT_DIR/../..")
 GARDEN_HOST_DIR=$(pwd "$SCRIPT_DIR")
 
 USER_SERVICE_DIR="$HOME/.config/systemd/user"
